@@ -1,5 +1,6 @@
-# Hi, I'm Wei-Ning Chang(Winnie) 👋
+# Hi, I'm Wei-Ning (Winnie) Chang 👋
 
+Graduate student in Business Analytics and Project Management with hands-on experience in financial and data analysis.
 I am currently pursuing a Master’s degree in Business Analytics and Project Management at the University of Connecticut, with a strong interest in data analysis, financial analytics, and data-driven decision making.
 
 Through my academic training and internship experience, I have developed strong skills in Python, SQL, and statistical analysis. I enjoy working with real-world data and turning complex datasets into practical business insights.
